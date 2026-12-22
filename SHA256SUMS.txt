@@ -1,2 +1,2 @@
-e9b6f2cd13e4d604ab689508ac1f3af2d0de00fcba3f1d0e75ef0427d46750cd  Tach-0.1.0-Windows-x64-Setup.exe
-e546575317ac3beb7ffd0389ee3618843ce480ebff835d4c0f0ef27bfa3f22db  Tach-0.1.0-Windows-x64-Portable.exe
+059cca17d10ad356664c94f4b2cb303c78ff98629b845a56258cf93653e4a2f9  Tach-0.1.1-Windows-x64-Setup.exe
+11ba8308b86d3f8d2455520d6f589bb71e667a5d17384149cd56055926a5965c  Tach-0.1.1-Windows-x64-Portable.exe

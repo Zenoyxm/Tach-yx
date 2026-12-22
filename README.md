@@ -6,7 +6,7 @@ Tach 是一个面向 Windows 的第三方网络测速工具。它提供 Ping 时
 
 - 最新版：[Releases](https://github.com/Zenoyxm/Tach-yx/releases/latest)
 
-Windows x64，无需安装，双击 `Tach.exe` 即可运行。程序未做代码签名，Windows SmartScreen 可能提示；下载后请核对 SHA-256。
+Windows x64，提供安装版（Setup）和便携版（Portable）。安装版默认装到当前用户目录，无需管理员权限；便携版双击即可运行。程序未做代码签名，Windows SmartScreen 可能提示；下载后请核对 SHA-256。
 
 **本仓库只发布编译好的可执行文件和说明，不包含源代码。** 详见 [LICENSE](LICENSE)。
 
